@@ -1,14 +1,17 @@
 <p align="center">
   <img src="./banner.webp" alt="Reem Nidal Banat - Software Engineer" width="100%" />
 </p>
+<h1 align="center">Hi 👋, I'm Reem Nidal Banat</h1>
 
-# Hi 👋, I'm Reem Nidal Banat
+<h3 align="center">Software Engineer | Backend & Full-Stack Developer</h3>
 
-### Software Engineer | Backend & Full-Stack Developer
+<p align="center">
+  <em>Building reliable backend systems and clean web applications.</em>
+</p>
 
-Building reliable backend systems and clean web applications.
-📍 Amman, Jordan 🇯🇴
-
+<p align="center">
+  📍 Amman, Jordan 🇯🇴
+</p>
 ---
 
 ## 👩‍💻 About Me
