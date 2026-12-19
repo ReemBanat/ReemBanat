@@ -71,4 +71,6 @@
 ## 📊 GitHub Stats
 ![Reem's GitHub stats](https://github-readme-stats.vercel.app/api?username=ReemBanat&show_icons=true&theme=radical)
 
-🚀 *Turning real problems into clean, reliable software.*
+<p align="center">
+  <em>🚀 Turning real problems into clean, reliable software.</em>
+</p>
