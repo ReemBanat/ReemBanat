@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.webp" alt="Reem Nidal Banat - Software Engineer" width="100%" />
+  <img src="./banner.webp" alt="Reem Nidal Banat - Software Engineer" width="70%" />
 </p>
 
 # Hi 👋, I'm Reem Nidal Banat
